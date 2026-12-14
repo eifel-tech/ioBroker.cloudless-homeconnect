@@ -37,6 +37,19 @@
 			"default": 14,
 			"min": 0
 		},
+		"socketTimeout": {
+			"xs": 12,
+			"sm": 12,
+			"md": 6,
+			"lg": 4,
+			"xl": 4,
+			"type": "number",
+			"label": "socketTimeout",
+			"help": "socketTimeout_help",
+			"newLine": true,
+			"default": 30,
+			"min": 1
+		},
 		"communicationError": {
 			"xs": 12,
 			"sm": 12,

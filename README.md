@@ -27,6 +27,11 @@ Adapter for Homeconnect devices without cloud communication
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+
+- (eifel-tech) Configure socket timeout in instance settings (Issue 607)
+
 ### 1.7.2 (2026-11-27)
 
 - (eifel-tech) Flag for selecting program without starting it

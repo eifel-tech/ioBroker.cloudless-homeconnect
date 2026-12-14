@@ -1,9 +1,11 @@
 {
-    "App_Email": "Email do aplicativo",
-    "App_Email_help": "Digite o e-mail usado no aplicativo Homeconnect",
-    "App_Password": "Senha do aplicativo",
-    "App_Password_help": "Digite a senha usada no aplicativo Homeconnect",
-    "communicationError": "Erros de comunicação de saída como log de depuração",
-    "maxRetries": "Número de tentativas de conexão",
-    "maxRetries_help": "Digite com que frequência o adaptador deve tentar se conectar a um dispositivo no caso de um erro de comunicação. Se for 0, ele continua tentando continuamente."
+	"App_Email": "Email do aplicativo",
+	"App_Email_help": "Digite o e-mail usado no aplicativo Homeconnect",
+	"App_Password": "Senha do aplicativo",
+	"App_Password_help": "Digite a senha usada no aplicativo Homeconnect",
+	"communicationError": "Erros de comunicação de saída como log de depuração",
+	"maxRetries": "Número de tentativas de conexão",
+	"maxRetries_help": "Digite com que frequência o adaptador deve tentar se conectar a um dispositivo no caso de um erro de comunicação. Se for 0, ele continua tentando continuamente.",
+	"socketTimeout": "Tempo limite de conexão",
+	"socketTimeout_help": "Insira o tempo limite para o estabelecimento de uma nova conexão. O valor padrão é 30 segundos."
 }
