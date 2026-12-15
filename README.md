@@ -27,8 +27,7 @@ Adapter for Homeconnect devices without cloud communication
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-
-### **WORK IN PROGRESS**
+### 1.7.3 (2026-12-15)
 
 - (eifel-tech) Dependency update (Issue #608)
 
@@ -47,10 +46,6 @@ Adapter for Homeconnect devices without cloud communication
 ### 1.6.4 (2026-03-13)
 
 - (eifel-tech) Dependency updates and required Admin-Version >= 7.6.20
-
-### 1.6.3 (2025-09-15)
-
-- (eifel-tech) Try to replace access=none in some options (Issue #333)
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

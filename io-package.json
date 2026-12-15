@@ -1,8 +1,21 @@
 {
 	"common": {
 		"name": "cloudless-homeconnect",
-		"version": "1.7.2",
+		"version": "1.7.3",
 		"news": {
+			"1.7.3": {
+				"en": "Dependency update (Issue #608)",
+				"de": "Update zu Abhängigkeiten (Issue #608)",
+				"ru": "Обновление зависимостей (выпуск #608)",
+				"pt": "Dependency Update (Edição #608)",
+				"nl": "Update van de afhankelijkheid (probleem #608)",
+				"fr": "Dependency Update (numéro #608)",
+				"it": "Update (numero #608)",
+				"es": "Actualización de dependencias (número #608)",
+				"pl": "Aktualizacja zależności (wydanie #608)",
+				"uk": "Оновлення залежностей (випуск #608)",
+				"zh-cn": "依赖关系更新（问题 #608）"
+			},
 			"1.7.2": {
 				"en": "Flag for selecting program without starting it",
 				"de": "Flag für Programmwahl ohne Start",
@@ -18,7 +31,7 @@
 			},
 			"1.7.1": {
 				"en": "Optimizing heartbeat (Issue #566)",
-				"de": "Heartbeat optimieren (Ausgabe #566)",
+				"de": "Heartbeat optimieren (Issue #566)",
 				"ru": "Оптимизация сердцебиения (выпуск #566)",
 				"pt": "Otimizando a pulsação (Edição #566)",
 				"nl": "Hartslag optimaliseren (Kwestie #566)",
@@ -80,19 +93,6 @@
 				"pl": "Aktualizacje zależności i wersja node- > = 20",
 				"uk": "Залежність оновлення та налаштування вузлів >= 20 хв",
 				"zh-cn": "依赖性更新和节点转换 20 (简体中文)"
-			},
-			"1.6.1": {
-				"en": "Possibility to log communication errors as debug (Issue #242)",
-				"de": "Möglichkeit, Kommunikationsfehler als Debug zu protokollieren (Issue #242)",
-				"ru": "Возможность регистрации ошибок связи в качестве отладки (выпуск #242)",
-				"pt": "Possibilidade de registrar erros de comunicação como debug (Issue #242)",
-				"nl": "Mogelijkheid om communicatiefouten te loggen als debug (Issue #242)",
-				"fr": "Possibilité d'enregistrer les erreurs de communication comme debug (Émission #242)",
-				"it": "Possibilità di registrare errori di comunicazione come debug (Issue #242)",
-				"es": "Posibilidad de registrar errores de comunicación como depuración (Isue #242)",
-				"pl": "Możliwość logowania błędów komunikacyjnych jako debug (wydanie # 242)",
-				"uk": "Можливість вводити помилки зв'язку як дебюг (Issue #242)",
-				"zh-cn": "有可能将通信错误记录为调试( 问题 # 242)"
 			}
 		},
 		"titleLang": {
