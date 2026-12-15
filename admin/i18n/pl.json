@@ -5,7 +5,5 @@
 	"App_Password_help": "Podaj hasło używane w aplikacji Homecontentable",
 	"communicationError": "Wyjście błędów komunikacji jako dziennik debugowania",
 	"maxRetries": "Liczba prób połączenia",
-	"maxRetries_help": "Podaj jak często adapter powinien próbować ponownie połączyć się z urządzeniem w przypadku błędu komunikacyjnego. Jeśli to jest 0, ciągle próbuje.",
-	"socketTimeout": "Limit czasu gniazda",
-	"socketTimeout_help": "Wprowadź, kiedy ma zostać nawiązane nowe połączenie. Wartość domyślna to 30 sekund."
+	"maxRetries_help": "Podaj jak często adapter powinien próbować ponownie połączyć się z urządzeniem w przypadku błędu komunikacyjnego. Jeśli to jest 0, ciągle próbuje."
 }

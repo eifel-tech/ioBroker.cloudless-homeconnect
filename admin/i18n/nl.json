@@ -5,7 +5,5 @@
 	"App_Password_help": "Voer het wachtwoord in de Homeconnect-app in",
 	"communicationError": "Communicatiefouten weergeven als foutopsporingslogboek",
 	"maxRetries": "Aantal verbindingspogingen",
-	"maxRetries_help": "Voer in hoe vaak de adapter moet proberen om opnieuw verbinding te maken met een apparaat in het geval van een communicatiefout. Als het 0 is, blijft het continu proberen.",
-	"socketTimeout": "Socket-time-out",
-	"socketTimeout_help": "Voer in wanneer een nieuwe verbinding tot stand moet worden gebracht. De standaardwaarde is 30 seconden."
+	"maxRetries_help": "Voer in hoe vaak de adapter moet proberen om opnieuw verbinding te maken met een apparaat in het geval van een communicatiefout. Als het 0 is, blijft het continu proberen."
 }

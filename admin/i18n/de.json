@@ -5,7 +5,5 @@
 	"App_Password_help": "Geben Sie das in der Homeconnect App verwendete Passwort ein",
 	"communicationError": "Kommunikationsfehler als Debug-Log ausgeben",
 	"maxRetries": "Anzahl Verbindungsversuche",
-	"maxRetries_help": "Geben Sie ein, wie oft der Adapter den Neuaufbau zu einem Gerät bei einem Kommunikationsfehler versuchen soll. Bei 0 wird immer weiter probiert.",
-	"socketTimeout": "Socket Timeout",
-	"socketTimeout_help": "Geben Sie ein, wann eine neue Verbindung aufgebaut werden soll. Standardwert ist 30 Sekunden."
+	"maxRetries_help": "Geben Sie ein, wie oft der Adapter den Neuaufbau zu einem Gerät bei einem Kommunikationsfehler versuchen soll. Bei 0 wird immer weiter probiert."
 }

@@ -30,7 +30,7 @@ Adapter for Homeconnect devices without cloud communication
 
 ### **WORK IN PROGRESS**
 
-- (eifel-tech) Configure socket timeout in instance settings (Issue 607)
+- (eifel-tech) Dependency update (Issue #608)
 
 ### 1.7.2 (2026-11-27)
 

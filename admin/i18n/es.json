@@ -5,7 +5,5 @@
 	"App_Password_help": "Introduzca la contraseña utilizada en la aplicación Homeconnect",
 	"communicationError": "Errores de comunicación de salida como registro de depuración",
 	"maxRetries": "Número de intentos de conexión",
-	"maxRetries_help": "Ingrese con qué frecuencia el adaptador debe intentar reconectarse a un dispositivo en caso de error de comunicación. Si es 0, sigue intentando continuamente.",
-	"socketTimeout": "Tiempo de espera del socket",
-	"socketTimeout_help": "Introduzca cuándo debe establecerse una nueva conexión. El valor predeterminado es de 30 segundos."
+	"maxRetries_help": "Ingrese con qué frecuencia el adaptador debe intentar reconectarse a un dispositivo en caso de error de comunicación. Si es 0, sigue intentando continuamente."
 }
