@@ -31,7 +31,7 @@
     "axios": "^1.22.0",
     "cheerio": "^1.2.0",
     "http-cookie-agent": "^9.0.0",
-    "tough-cookie": "^6.1.0",
+    "tough-cookie": "^6.1.1",
     "ws": "^8.23.1"
   },
   "devDependencies": {
